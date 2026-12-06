@@ -1,7 +1,7 @@
 <h1 align="center">Sohan Bhat</h1>
 
 <p align="center">
-  I build neural networks from scratch, web apps, and robots.<br />
+  I'm 15 and a sophomore in Frisco, Texas. I build neural networks, web apps, and robots.<br />
   My projects, write-ups and robotics are all on my website, <a href="https://sohanbhat.me/">sohanbhat.me</a>
 </p>
 
@@ -15,12 +15,16 @@
 
 | Project | About |
 | :-- | :-- |
-| [signnet](https://sohanbhat.me/signnet/) | Neural network in pure math, 90.06% on traffic signs |
+| [agent-ctx](https://sohanbhat.me/agent-ctx/) | Universal memory shared by your coding agents |
+| [signnet](https://sohanbhat.me/signnet/) | GTSRB trained neural network built in pure math with 90.06% accuracy |
 | [OpenHAL](https://sohanbhat.me/OpenHAL/) | Lets AI agents control hardware through 36 drivers |
-| [wobbl](https://sohanbhat.me/wobbl/) | Simulates parts and circuits before you build them |
-| [oopsy](https://sohanbhat.me/oopsy/) | Undo for <code>rm -rf</code>, git and database mistakes |
+| [wobbl](https://sohanbhat.me/wobbl/) | Simulates parts, circuits, or anything you want through an agentic perspective |
 
 [All projects](https://sohanbhat.me/projects/)
+
+## Honors
+
+[NASA Space Apps 2026 Global Nominee](https://sohanbhat.me/honors/)
 
 ## Write-ups
 
