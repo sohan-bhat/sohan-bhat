@@ -1,7 +1,7 @@
 <h1 align="center">Sohan Bhat</h1>
 
 <p align="center">
-  I'm 15 and a sophomore in Frisco, Texas. I build neural networks, web apps, and robots.<br />
+  I'm 15 and a sophomore in Frisco, Texas. I build tools for AI agents, neural networks, and robots.<br />
   My projects, write-ups and robotics are all on my website, <a href="https://sohanbhat.me/">sohanbhat.me</a>
 </p>
 
