@@ -2,7 +2,7 @@
 
 <p align="center">
   I'm 15 and a sophomore in Frisco, Texas. I build software from first principles, including tools for AI agents, neural networks, and robots.<br />
-  My projects, write-ups and robotics are all on my website, <a href="https://sohanbhat.me/">sohanbhat.me</a>
+  My projects, research and robotics are all on my website, <a href="https://sohanbhat.me/">sohanbhat.me</a>
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@
 
 [NASA Space Apps 2026 Global Nominee](https://sohanbhat.me/honors/)
 
-## Articles
+## Research
 
-[LHD: Early Detection of Silent Training Failures in Neural Networks](https://sohanbhat.me/articles/lhd)
+[LHD: Early Detection of Silent Training Failures in Neural Networks](https://sohanbhat.me/research/lhd)
 
 ## Robotics
 
