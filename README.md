@@ -26,9 +26,9 @@
 
 [NASA Space Apps 2026 Global Nominee](https://sohanbhat.me/honors/)
 
-## Write-ups
+## Articles
 
-[LHD: Early Detection of Silent Training Failures in Neural Networks](https://sohanbhat.me/write-ups/lhd/)
+[LHD: Early Detection of Silent Training Failures in Neural Networks](https://sohanbhat.me/articles/lhd)
 
 ## Robotics
 
