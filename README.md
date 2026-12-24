@@ -24,7 +24,7 @@
 
 ## Honors
 
-[NASA Space Apps 2026 Global Nominee](https://sohanbhat.me/honors/)
+[NASA Space Apps 2026 Global Nominee](https://sohanbhat.me/competitions/#nasa-space-apps)
 
 ## Research
 
@@ -32,4 +32,4 @@
 
 ## Robotics
 
-[FRC Team 2714](https://sohanbhat.me/robotics/)
+[FRC Team 2714](https://sohanbhat.me/competitions/#frc-team-2714)
